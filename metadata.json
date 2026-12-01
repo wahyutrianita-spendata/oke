@@ -1,0 +1,6 @@
+{
+  "name": "Neon Apex 3D",
+  "description": "Game balap mobil 3D arcade multiplayer real-time bergaya futuristik malam hari dengan fitur drift, nitro boost, dan kontrol desktop maupun mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
